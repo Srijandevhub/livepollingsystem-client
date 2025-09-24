@@ -1,0 +1,15 @@
+.badge {
+    display: inline-flex;
+    align-items: center;
+    background: linear-gradient(to right, #7565D9 0%, #4D0ACD 100%);
+    min-height: 31px;
+    border-radius: 60px;
+    padding: 0 10px;
+    gap: 7px;
+    color: #fff;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    min-width: 135px;
+    justify-content: center;
+}

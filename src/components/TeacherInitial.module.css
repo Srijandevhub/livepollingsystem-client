@@ -1,0 +1,21 @@
+.wrapper {
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+.body {
+    flex-grow: 1;
+    padding: 81px 123px;
+    overflow: auto;
+}
+.footer {
+    border-top: 1px solid #B6B6B6;
+    padding: 20px 72px 14px;
+    text-align: end;
+}
+.heading {
+    max-width: 759px;
+}
+.questionWapper {
+    max-width: 865px;
+}

@@ -1,0 +1,36 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 19px;
+}
+.header h2 {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 600;
+    color: #000;
+    margin: 0;
+}
+.body {
+    position: relative;
+}
+.textarea {
+    height: 174px;
+    background-color: #f2f2f2;
+    padding: 20px;
+    resize: none;
+    font-size: 18px;
+    font-family: 'Sora', sans-serif;
+    color: #000;
+    width: 100%;
+    border: none;
+    outline: none;
+    padding-bottom: 40px;
+}
+.count {
+    font-size: 15px;
+    color: #000;
+    position: absolute;
+    bottom: 36px;
+    right: 15px;
+}
